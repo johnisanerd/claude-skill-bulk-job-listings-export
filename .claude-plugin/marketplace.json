@@ -1,0 +1,22 @@
+{
+  "name": "claude-skill-bulk-job-listings-export",
+  "owner": {
+    "name": "John Cole",
+    "email": "29712567+johnisanerd@users.noreply.github.com"
+  },
+  "metadata": {
+    "description": "Bulk export Google Jobs listings to CSV, Excel, or JSON at a cost you can quote up front.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "apify-bulk-job-listings-export",
+      "source": "./apify-bulk-job-listings-export",
+      "skills": "./",
+      "description": "Export Google Jobs listings in bulk to CSV, Excel, Sheets, or JSON. Flat one-row-per-opening output, multi-query batches, exclusion filters that shrink the file and the bill, and job_id dedupe across runs.",
+      "keywords": ["apify", "google-jobs", "csv-export", "bulk-export", "job-board", "jobs", "dataset", "json", "recruiting", "mcp", "claude"],
+      "category": "data-extraction",
+      "version": "1.0.0"
+    }
+  ]
+}
